@@ -1,0 +1,31 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="dmzorangenamak"
+version="1.0.0"
+displayName="DMZ Orange Namekian"
+authors="NiferX"
+description='''Adds Orange Namekian for Namekians once every super form is unlocked.'''
+
+[[dependencies.dmzorangenamak]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.dmzorangenamak]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.20.2)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.dmzorangenamak]]
+    modId="dragonminez"
+    mandatory=true
+    versionRange="[2.2.1,)"
+    ordering="AFTER"
+    side="BOTH"
